@@ -13,7 +13,7 @@ Globally enable Yarn package manager or use npm instead to manage dependencies a
 $ yarn install
 ```
 
-## Local Configuration
+## Local configuration
 
 ### Environment
 
@@ -56,4 +56,7 @@ $ yarn start:prod
 ```bash
 # run unit tests
 $ yarn test
+
+# run e2e tests
+$ yarn test:e2e
 ```
